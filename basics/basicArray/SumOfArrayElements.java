@@ -1,3 +1,4 @@
+package basics.basicArray;
 public class SumOfArrayElements {
     public static int sum(int[] arr , int n) {
         int sum = 0;
